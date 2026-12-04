@@ -3,7 +3,7 @@ date: '2025-09-01'
 title: 'Data Scientist'
 company: 'Actual Reality Technologies'
 location: 'Perrysburg, OH'
-range: 'September 2025 to Present'
+range: 'September 2025 to May 2026'
 url: ''
 ---
 
